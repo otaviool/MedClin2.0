@@ -1,0 +1,5 @@
+{
+  "name": "MedClin",
+  "description": "Sistema Transacional de Agendamento de Saúde com suporte a multi-profissionais e portal do paciente.",
+  "requestFramePermissions": []
+}
